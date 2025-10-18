@@ -1,0 +1,52 @@
+name: ecommerceapp
+description: "A new Flutter e-commerce app with Firebase authentication and Firestore."
+publish_to: 'none' # Prevent publishing to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+
+  # Firebase Core (required for initialization)
+  firebase_core: ^3.4.0
+
+  # Firebase Authentication (for login/signup)
+  firebase_auth: ^5.1.2
+
+  # Firestore Database (for storing products)
+  cloud_firestore: ^5.3.0
+
+  # State management
+  provider: ^6.1.2
+
+  # Optional: for image display & caching (used in product images)
+  cached_network_image: ^3.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # If you plan to use local images later, uncomment below:
+  # assets:
+  #   - assets/images/
+
+  # Example for adding custom fonts later (optional)
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-Bold.ttf
+  #         weight: 700
